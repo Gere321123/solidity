@@ -1,8 +1,5 @@
 #pragma once
 
-#include "libyul/backends/evm/ControlFlow.h"
-
-
 #include <libyul/backends/evm/SSACFGJunkBlockFinder.h>
 #include <libyul/backends/evm/SSACFGLiveness.h>
 #include <libyul/backends/evm/SSACFGStackLayout.h>
@@ -10,6 +7,8 @@
 
 namespace solidity::yul::ssa
 {
+
+class ReversePhiFunctionTransform;
 
 class StackLayoutGenerator
 {
